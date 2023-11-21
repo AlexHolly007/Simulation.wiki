@@ -66,4 +66,5 @@ which is 'result'. The value of this key will be the distance between the two po
 
 
 UML SEQUENCE
+
 <img width="686" alt="Screen Shot 2023-11-20 at 10 10 15 PM" src="https://github.com/AlexHolly007/Simulation-game/assets/99518091/82882fb1-16ba-4ab9-9084-6f4bc1fff670">
